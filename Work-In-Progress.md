@@ -112,12 +112,24 @@ The [`<listEvent>`] element contains a list of descriptions, each providing info
 ```
 
 #### [`<bibl>`]
-The `<bibl>` elements indicates bibliographic items cited elsewhere. Each `<bibl>` is accompanied by a separating @xml:id attribute to differentiate between them. Included in every `<bibl>` is a `<title>` element which describes the title for any kind of work, in this case, the sources that reported the lynchings. A typical `<bibl>` will look like this:
+The `<bibl>` elements indicate bibliographic items cited elsewhere. Each `<bibl>` is accompanied by a separating @xml:id attribute to differentiate between them. Included in every `<bibl>` is a `<title>` element which describes the title for any kind of work, in this case, the sources that reported the lynchings. A typical `<bibl>` will look like this:
 ```
 <title>New York Times</title>, <date when="1852-05-13">13 May 1852</date>
+
+```
+#### [`<listRelation>`]
+A [`<listRelation>`] is used to provide information about relationships between the people lynched; for this list, it means that the group was lynched together. It is only used to describe the relation.
+```
+<listRelation>
+     <relation name="memberOf" active="#Anon-02 #Anon-03 #Anon-04 #Anon-05 #Anon-06 #Anon-07" passive="AnonGrp-01">
+             <desc>
+                 <persName xml:id="AnonGrp-01-name2">Unknown 02</persName>, <persName xml:id="AnonGrp-01-name3">Unknown 03</persName>, <persName xml:id="AnonGrp-01-name4">Unknown 04</persName>, <persName xml:id="AnonGrp-01-name5">Unknown 05</persName>, <persName xml:id="AnonGrp-01-name6">Unknown 06</persName>, and <persName xml:id="AnonGrp-01-name7">Unknown 07</persName> were in a <persName xml:id="AnonGrp-001-name1">group of 6 Unknown Mexicans</persName> lynched on <date when="1852-04">Apr. 1852</date>.
+             </desc>
+     </relation>
+</listRelation>
 
 ```
 
 
 # Attribution
-This encoding manual was originally written by Thomas A. Carlson. David A. Michelson made revisions and additions. Michelle M. Taylor fully revised the document and encoded it in Markdown.  This work is licensed under a Creative Commons Attribution 4.0 Unported License. Copyright Vanderbilt University and the Contributor(s), 2018. 
+This encoding manual was adapted from the one provided by Thomas A. Carlson. Leslie A. Davila has made revisions to appropriate it for the List of Lynching Victims in Texas and encoded it in Markdown. This work is licensed under a Creative Commons Attribution 3.0 Unported License. Copyright Leslie A. Davila, 2019. 
